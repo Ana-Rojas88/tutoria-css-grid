@@ -1,0 +1,36 @@
+.contenedor-grid{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 15px;
+    padding: 1.5rem;
+}
+
+.elemento {
+  background-color: purple;
+  color: white;
+  padding: 30px;
+  text-align: center;
+  font-size: 22px;
+}
+
+/* El header ocupa las 3 columnas */
+.header {
+  grid-column: 1 / 4;
+}
+
+
+/* Sidebar ocupa 1 columna */
+.sidebar {
+  grid-column: 1 / 2;
+}
+
+/* Contenido ocupa 2 columnas */
+.contenido {
+  grid-column: 2 / 4;
+}
+
+
+/* Footer ocupa todas las columnas */
+.footer {
+  grid-column: 1 / 4;
+}

@@ -1,0 +1,17 @@
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 150px 150px;
+    gap: 6px;
+}
+
+.item {
+  background-color: tomato;
+  color: white;
+  font-size: 30px;
+  /* Centramos contenido */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}

@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.pagina {
+  display: grid;
+  /* Creamos columnas */
+  grid-template-columns: 200px 1fr 200px;
+  /* Creamos filas */
+  grid-template-rows: 120px auto 80px;
+
+  /* Distribución del layout */
+  grid-template-areas:
+    "header header header"
+    "menu contenido publicidad"
+    "footer footer footer";
+  min-height: 100vh;
+}
+
+.encabezado {
+  grid-area: header;
+  background-color: crimson;
+}
+
+.menu {
+  grid-area: menu;
+  background-color: orange;
+}
+
+.contenido {
+  grid-area: contenido;
+  background-color: seagreen;
+  color: white;
+}
+
+.publicidad {
+  grid-area: publicidad;
+  background-color: royalblue;
+  color: white;
+}
+
+.pie {
+  grid-area: footer;
+  background-color: black;
+  color: white;
+}
+
+/* Centramos todo */
+.encabezado,
+.menu,
+.contenido,
+.publicidad,
+.pie {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+}
